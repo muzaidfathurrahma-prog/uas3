@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kuis Online</h1>
+
+        <form id="quizForm">
+            <div class="question">
+                <p>1. HTML digunakan untuk?</p>
+                <label><input type="radio" name="q1" value="0"> Mengolah data</label>
+                <label><input type="radio" name="q1" value="20"> Membuat struktur web</label>
+                <label><input type="radio" name="q1" value="0"> Mengatur database</label>
+                <label><input type="radio" name="q1" value="0"> Mengelola server</label>
+            </div>
+
+            <div class="question">
+                <p>2. CSS berfungsi untuk?</p>
+                <label><input type="radio" name="q2" value="0"> Logika program</label>
+                <label><input type="radio" name="q2" value="20"> Mengatur tampilan</label>
+                <label><input type="radio" name="q2" value="0"> Menghubungkan database</label>
+                <label><input type="radio" name="q2" value="0"> Mengelola server</label>
+            </div>
+
+            <div class="question">
+                <p>3. JavaScript digunakan untuk?</p>
+                <label><input type="radio" name="q3" value="20"> Interaksi website</label>
+                <label><input type="radio" name="q3" value="0"> Styling halaman</label>
+                <label><input type="radio" name="q3" value="0"> Membuat tabel</label>
+                <label><input type="radio" name="q3" value="0"> Desain logo</label>
+            </div>
+
+            <div class="question">
+                <p>4. DOM adalah?</p>
+                <label><input type="radio" name="q4" value="20"> Representasi elemen HTML</label>
+                <label><input type="radio" name="q4" value="0"> Bahasa pemrograman</label>
+                <label><input type="radio" name="q4" value="0"> Database</label>
+                <label><input type="radio" name="q4" value="0"> Server</label>
+            </div>
+
+            <div class="question">
+                <p>5. Framework digunakan untuk?</p>
+                <label><input type="radio" name="q5" value="20"> Mempermudah pengembangan</label>
+                <label><input type="radio" name="q5" value="0"> Menghapus bug</label>
+                <label><input type="radio" name="q5" value="0"> Mengganti browser</label>
+                <label><input type="radio" name="q5" value="0"> Menjalankan server</label>
+            </div>
+
+            <button type="submit">Selesai</button>
+        </form>
+
+        <div id="result" class="result hidden"></div>
+        <button id="resetBtn" class="hidden">Ulangi Kuis</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
